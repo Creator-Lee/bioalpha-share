@@ -1,7 +1,7 @@
 {
   "_설명": "Cobious BioAlpha 자동 내보내기 (tools/export_share.js). Keith 양식 _양식_bio_alpha.json 기준. 값은 BioAlpha 계산 결과 그대로이며 추정치는 raw.추정항목에 표시.",
-  "source_date": "2026-11-28",
-  "generated_at": "2026-11-28T16:14:43.252+0",
+  "source_date": "2026-11-29",
+  "generated_at": "2026-11-29T21:23:25.405+0",
   "watchlist": [
     {
       "ticker": "GPCR",
@@ -43,7 +43,7 @@
         "Runway(년)": 2.2,
         "현금($M)": 1240,
         "연간소진($M)": 560,
-        "이벤트D_day": 672,
+        "이벤트D_day": 671,
         "점수구성": {
           "Risk Adj. ROI": 35,
           "Risk (안전도)": 16,
@@ -63,7 +63,14 @@
           "https://stockanalysis.com/stocks/gpcr/",
           "https://finviz.com/news/419427/structure-therapeutics-reports-third-quarter-2026-financial-results-and-recent-highlights",
           "https://www.panabee.com/news/structure-therapeutics-earnings-q3-2026"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 S (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -106,7 +113,7 @@
         "Runway(년)": 1.8,
         "현금($M)": 1190,
         "연간소진($M)": 650,
-        "이벤트D_day": 138,
+        "이벤트D_day": 137,
         "점수구성": {
           "Risk Adj. ROI": 35,
           "Risk (안전도)": 18,
@@ -125,7 +132,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/arwr/",
           "https://last10k.com/sec-filings/arwr/0000879407-26-000077.htm"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -147,10 +161,10 @@
         "현재단계": "PDUFA 대기",
         "적응증": "위식도역류질환(비미란성 GERD·미란성 식도염 치료·유지)",
         "후보물질": "케이캡 (테고프라잔, P-CAB; 미국 파트너 세벨라/브레인트리) / 에크노글루타이드(GLP-1)",
-        "현재가": 41950,
+        "현재가": 41850,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 888.3,
+        "시가총액($M)": 888.8,
         "성공확률": 0.85,
         "상승여력": "+25%",
         "하락위험": "-15%",
@@ -168,7 +182,7 @@
         "Runway(년)": "흑자",
         "현금($M)": 112.1,
         "연간소진($M)": 0,
-        "이벤트D_day": 42,
+        "이벤트D_day": 41,
         "점수구성": {
           "Risk Adj. ROI": 29.6,
           "Risk (안전도)": 19.5,
@@ -190,7 +204,14 @@
         "출처": [
           "https://m.sedaily.com/article/20119116",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=195940"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 S (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -233,7 +254,7 @@
         "Runway(년)": 1.3,
         "현금($M)": 960,
         "연간소진($M)": 720,
-        "이벤트D_day": 306,
+        "이벤트D_day": 305,
         "점수구성": {
           "Risk Adj. ROI": 32.7,
           "Risk (안전도)": 14,
@@ -252,7 +273,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/vktx/",
           "https://www.rttnews.com/3704901/viking-therapeutics-reports-wider-q3-loss-as-vk2735-phase-3-programs-advance.aspx"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -295,7 +323,7 @@
         "Runway(년)": 2.3,
         "현금($M)": 643,
         "연간소진($M)": 280,
-        "이벤트D_day": 209,
+        "이벤트D_day": 208,
         "점수구성": {
           "Risk Adj. ROI": 26.4,
           "Risk (안전도)": 17,
@@ -314,7 +342,14 @@
           "https://stockanalysis.com/stocks/celc/",
           "https://www.cancernetwork.com/view/fda-accepts-snda-for-gedatolisib-in-pik3ca-mutant-hr-her2-breast-cancer",
           "https://finviz.com/news/417581/celcuity-inc-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 S (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -357,7 +392,7 @@
         "Runway(년)": 3.8,
         "현금($M)": 1290,
         "연간소진($M)": 340,
-        "이벤트D_day": 33,
+        "이벤트D_day": 32,
         "점수구성": {
           "Risk Adj. ROI": 21.3,
           "Risk (안전도)": 17.5,
@@ -378,7 +413,14 @@
           "https://stockanalysis.com/stocks/abvx/",
           "https://www.cnbc.com/2026/11/23/abivax-scorpion-capital-obefazimod.html",
           "https://finviz.com/news/375260/abivax-announces-positive-pre-nda-interaction-with-the-fda-for-obefazimod"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -421,7 +463,7 @@
         "Runway(년)": 2.9,
         "현금($M)": 1150,
         "연간소진($M)": 400,
-        "이벤트D_day": 17,
+        "이벤트D_day": 16,
         "점수구성": {
           "Risk Adj. ROI": 24.3,
           "Risk (안전도)": 19.5,
@@ -441,7 +483,14 @@
           "https://stockanalysis.com/stocks/idya/",
           "https://finviz.com/news/413961/ideaya-biosciences-reports-financial-results-for-the-third-quarter-2026-and-provides-a-business-update",
           "https://www.ibtimes.com.au/ideaya-shares-fall-darovasertib-fda-review-1878798"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -484,7 +533,7 @@
         "Runway(년)": 2.9,
         "현금($M)": 643.1,
         "연간소진($M)": 220,
-        "이벤트D_day": 79,
+        "이벤트D_day": 78,
         "점수구성": {
           "Risk Adj. ROI": 21.8,
           "Risk (안전도)": 16,
@@ -504,7 +553,14 @@
           "https://stockanalysis.com/stocks/nams/",
           "https://www.sec.gov/Archives/edgar/data/0001936258/000119312526446219/nams-ex99_1.htm",
           "https://finviz.com/news/415306/newamsterdam-pharma-provides-corporate-update-and-reports-third-quarter-financial-results"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -547,7 +603,7 @@
         "Runway(년)": 3.6,
         "현금($M)": 1050,
         "연간소진($M)": 290,
-        "이벤트D_day": 123,
+        "이벤트D_day": 122,
         "점수구성": {
           "Risk Adj. ROI": 20.4,
           "Risk (안전도)": 18.5,
@@ -567,7 +623,14 @@
           "https://stockanalysis.com/stocks/dftx/",
           "https://www.panabee.com/news/definium-therapeutics-earnings-q3-2026",
           "https://finviz.com/news/419663/definium-beats-on-a-warrant-aided-loss-as-two-more-phase-3-wins-de-risk-dt120-but-the-stock-still-sits-near-its-quarter-lows"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -610,7 +673,7 @@
         "Runway(년)": 2.6,
         "현금($M)": 624.7,
         "연간소진($M)": 240,
-        "이벤트D_day": 24,
+        "이벤트D_day": 23,
         "점수구성": {
           "Risk Adj. ROI": 17.7,
           "Risk (안전도)": 16,
@@ -629,7 +692,14 @@
           "https://stockanalysis.com/stocks/mlys/",
           "https://finviz.com/news/415869/mineralys-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
           "https://www.earningswhispers.com/article/MLYS/r1551"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -672,7 +742,7 @@
         "Runway(년)": 4.3,
         "현금($M)": 985,
         "연간소진($M)": 230,
-        "이벤트D_day": 123,
+        "이벤트D_day": 122,
         "점수구성": {
           "Risk Adj. ROI": 20.3,
           "Risk (안전도)": 19,
@@ -692,7 +762,14 @@
           "https://stockanalysis.com/stocks/cgon/",
           "https://www.urologytimes.com/view/cretostimogene-reduces-recurrence-risk-by-68-in-phase-3-pivot-006-trial-in-nmibc",
           "https://www.panabee.com/news/cg-oncology-earnings-q3-2026"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -735,7 +812,7 @@
         "Runway(년)": 1.1,
         "현금($M)": 431.3,
         "연간소진($M)": 380,
-        "이벤트D_day": 33,
+        "이벤트D_day": 32,
         "점수구성": {
           "Risk Adj. ROI": 27.4,
           "Risk (안전도)": 11.5,
@@ -755,7 +832,14 @@
           "https://stockanalysis.com/stocks/alms/",
           "https://finviz.com/news/422128/alumis-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates",
           "https://www.panabee.com/news/alumis-earnings-q3-2026"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -798,7 +882,7 @@
         "Runway(년)": 2.4,
         "현금($M)": 404,
         "연간소진($M)": 170,
-        "이벤트D_day": 138,
+        "이벤트D_day": 137,
         "점수구성": {
           "Risk Adj. ROI": 19.7,
           "Risk (안전도)": 16.5,
@@ -818,7 +902,14 @@
           "https://stockanalysis.com/stocks/lbrx/",
           "https://www.panabee.com/news/lb-pharmaceuticals-earnings-q3-2026",
           "https://finviz.com/news/417717/lb-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
-        ]
+        ],
+        "매수조건": {
+          "통과": true,
+          "근거": [
+            "✓ 등급 A (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -861,7 +952,7 @@
         "Runway(년)": 1.4,
         "현금($M)": 414,
         "연간소진($M)": 290,
-        "이벤트D_day": 79,
+        "이벤트D_day": 78,
         "점수구성": {
           "Risk Adj. ROI": 20.2,
           "Risk (안전도)": 13,
@@ -881,7 +972,14 @@
           "https://stockanalysis.com/stocks/olma/",
           "https://finviz.com/news/419837/olema-oncology-reports-third-quarter-2026-financial-and-operating-results",
           "https://quartr.com/events/olema-oncology-inc-olma-stifel-2026-healthcare-conference-2026_FelijHsA"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -924,7 +1022,7 @@
         "Runway(년)": 4.7,
         "현금($M)": 1169,
         "연간소진($M)": 250,
-        "이벤트D_day": 214,
+        "이벤트D_day": 213,
         "점수구성": {
           "Risk Adj. ROI": 18.8,
           "Risk (안전도)": 20,
@@ -945,7 +1043,14 @@
           "https://stockanalysis.com/stocks/iron/",
           "https://finviz.com/news/416994/disc-medicine-reports-third-quarter-2026-financial-results-and-provides-business-update",
           "https://finviz.com/news/403992/disc-medicine-shares-rise-60-after-phase-3-bitopertin-trial-meets-primary-and-secondary-endpoints"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -967,10 +1072,10 @@
         "현재단계": "Phase 3",
         "적응증": "무릎 골관절염(연골결손)",
         "후보물질": "카티스템 (제대혈 유래 줄기세포)",
-        "현재가": 8690,
+        "현재가": 8680,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 254.7,
+        "시가총액($M)": 255.2,
         "성공확률": 0.7,
         "상승여력": "+50%",
         "하락위험": "-30%",
@@ -988,7 +1093,7 @@
         "Runway(년)": 2.5,
         "현금($M)": 144.6,
         "연간소진($M)": 57.2,
-        "이벤트D_day": 33,
+        "이벤트D_day": 32,
         "점수구성": {
           "Risk Adj. ROI": 20.2,
           "Risk (안전도)": 13.5,
@@ -1010,7 +1115,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=078160",
           "https://stockanalysis.com/quote/kosdaq/078160/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1053,7 +1165,7 @@
         "Runway(년)": 3.1,
         "현금($M)": 1300,
         "연간소진($M)": 420,
-        "이벤트D_day": 29,
+        "이벤트D_day": 28,
         "점수구성": {
           "Risk Adj. ROI": 10.7,
           "Risk (안전도)": 20,
@@ -1072,7 +1184,14 @@
           "https://stockanalysis.com/stocks/prax/",
           "https://finviz.com/news/418883/praxis-precision-medicines-provides-corporate-update-and-reports-third-quarter-2026-financial-results",
           "https://finviz.com/news/422265/praxis-precision-medicines-details-launch-readiness-for-relutrigine-and-ulixacaltamide-and-outlines-expanded-pipeline-in-preparation-to-be-the-preeminent-cns-biotech-at-investor-day"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1115,7 +1234,7 @@
         "Runway(년)": 2,
         "현금($M)": 647.1,
         "연간소진($M)": 330,
-        "이벤트D_day": 180,
+        "이벤트D_day": 179,
         "점수구성": {
           "Risk Adj. ROI": 21.3,
           "Risk (안전도)": 17,
@@ -1135,7 +1254,14 @@
           "https://stockanalysis.com/stocks/zbio/",
           "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926123035/tm2628936d1_ex99-1.htm",
           "https://finviz.com/news/416717/zenas-biopharma-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1157,10 +1283,10 @@
         "현재단계": "Phase 3",
         "적응증": "영유아·소아 폐렴구균 예방",
         "후보물질": "GBP410 (21가 폐렴구균 단백접합 백신, 사노피 공동)",
-        "현재가": 40600,
+        "현재가": 40550,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 2380.9,
+        "시가총액($M)": 2385.1,
         "성공확률": 0.65,
         "상승여력": "+50%",
         "하락위험": "-30%",
@@ -1178,7 +1304,7 @@
         "Runway(년)": 10.4,
         "현금($M)": 622.3,
         "연간소진($M)": 60,
-        "이벤트D_day": 306,
+        "이벤트D_day": 305,
         "점수구성": {
           "Risk Adj. ROI": 17.1,
           "Risk (안전도)": 16.5,
@@ -1201,7 +1327,14 @@
           "https://dailymedi.com/news/news_view.php?wr_id=942288",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=302440",
           "https://stockanalysis.com/quote/krx/302440/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1244,7 +1377,7 @@
         "Runway(년)": 1.9,
         "현금($M)": 791,
         "연간소진($M)": 420,
-        "이벤트D_day": 32,
+        "이벤트D_day": 31,
         "점수구성": {
           "Risk Adj. ROI": 16.3,
           "Risk (안전도)": 18,
@@ -1263,7 +1396,14 @@
           "https://stockanalysis.com/stocks/cogt/",
           "https://www.ajmc.com/view/fda-approves-bezuclastinib-plus-sunitinib-for-gist-after-imatinib",
           "https://investingnews.com/cogent-biosciences-reports-recent-business-highlights-and-third-quarter-2026-financial-results/"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1306,7 +1446,7 @@
         "Runway(년)": 3.8,
         "현금($M)": 2630,
         "연간소진($M)": 700,
-        "이벤트D_day": 33,
+        "이벤트D_day": 32,
         "점수구성": {
           "Risk Adj. ROI": 8.8,
           "Risk (안전도)": 15,
@@ -1327,7 +1467,14 @@
           "https://biospace.com/drug-development/summits-pd-1xvegf-rejected-by-fda-in-lung-cancer",
           "https://stockanalysis.com/stocks/smmt/",
           "https://quartr.com/events/summit-therapeutics-inc-smmt-q3-2026_FkQBrph5"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1352,7 +1499,7 @@
         "현재가": 58000,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 2264.7,
+        "시가총액($M)": 2271.5,
         "성공확률": 0.62,
         "상승여력": "+55%",
         "하락위험": "-35%",
@@ -1370,7 +1517,7 @@
         "Runway(년)": "흑자",
         "현금($M)": 17.4,
         "연간소진($M)": 0,
-        "이벤트D_day": 214,
+        "이벤트D_day": 213,
         "점수구성": {
           "Risk Adj. ROI": 13.9,
           "Risk (안전도)": 16.5,
@@ -1392,7 +1539,14 @@
           "https://www.fnnews.com/news/202611100834076884",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=009420",
           "https://stockanalysis.com/quote/krx/009420/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1435,7 +1589,7 @@
         "Runway(년)": 3.2,
         "현금($M)": 236.7,
         "연간소진($M)": 75,
-        "이벤트D_day": 92,
+        "이벤트D_day": 91,
         "점수구성": {
           "Risk Adj. ROI": 12.4,
           "Risk (안전도)": 19,
@@ -1454,7 +1608,14 @@
           "https://stockanalysis.com/stocks/pvla/",
           "https://finviz.com/news/416824/palvella-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update",
           "https://www.panabee.com/news/palvella-therapeutics-earnings-q3-2026"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1476,10 +1637,10 @@
         "현재단계": "Phase 3 topline 대기",
         "적응증": "HER2 양성 유방암 (중국)",
         "후보물질": "LCB14 (FS-1502, HER2 ADC; 중국 포순제약)",
-        "현재가": 68900,
+        "현재가": 69200,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 1907.2,
+        "시가총액($M)": 1921.2,
         "성공확률": 0.7,
         "상승여력": "+15%",
         "하락위험": "-10%",
@@ -1497,7 +1658,7 @@
         "Runway(년)": 4.6,
         "현금($M)": 622,
         "연간소진($M)": 134.8,
-        "이벤트D_day": 123,
+        "이벤트D_day": 122,
         "점수구성": {
           "Risk Adj. ROI": 17.5,
           "Risk (안전도)": 15.5,
@@ -1521,7 +1682,14 @@
           "https://www.sentv.co.kr/article/view/sentv202611130205",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=141080",
           "https://stockanalysis.com/quote/kosdaq/141080/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1564,7 +1732,7 @@
         "Runway(년)": 1.6,
         "현금($M)": 1134,
         "연간소진($M)": 700,
-        "이벤트D_day": 54,
+        "이벤트D_day": 53,
         "점수구성": {
           "Risk Adj. ROI": 16.7,
           "Risk (안전도)": 15.5,
@@ -1582,7 +1750,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/dyn/",
           "https://investingnews.com/dyne-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-highlights/"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 B (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1625,7 +1800,7 @@
         "Runway(년)": 1.4,
         "현금($M)": 462,
         "연간소진($M)": 320,
-        "이벤트D_day": 151,
+        "이벤트D_day": 150,
         "점수구성": {
           "Risk Adj. ROI": 16.3,
           "Risk (안전도)": 16,
@@ -1643,7 +1818,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/imnm/",
           "https://finviz.com/news/419521/immunome-reports-third-quarter-2026-financial-results-and-provides-business-update"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1686,7 +1868,7 @@
         "Runway(년)": 1.9,
         "현금($M)": 444,
         "연간소진($M)": 230,
-        "이벤트D_day": 64,
+        "이벤트D_day": 63,
         "점수구성": {
           "Risk Adj. ROI": 12.1,
           "Risk (안전도)": 14.5,
@@ -1706,7 +1888,14 @@
           "https://www.psychiatrictimes.com/view/nda-submission-complete-comp360-psilocybin-for-treatment-resistant-depression",
           "https://stockanalysis.com/stocks/cmps/",
           "https://www.sec.gov/Archives/edgar/data/0001816590/000181659026000078/q32026pressrelease.htm"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1728,10 +1917,10 @@
         "현재단계": "품목허가 심사",
         "적응증": "전이성 거세저항성 전립선암(mCRPC)",
         "후보물질": "177Lu-포큐보타이드 (PSMA 표적 방사성치료제)",
-        "현재가": 13950,
+        "현재가": 13860,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 134.5,
+        "시가총액($M)": 134,
         "성공확률": 0.6,
         "상승여력": "+60%",
         "하락위험": "-40%",
@@ -1749,7 +1938,7 @@
         "Runway(년)": 6.9,
         "현금($M)": 49.2,
         "연간소진($M)": 7.1,
-        "이벤트D_day": 123,
+        "이벤트D_day": 122,
         "점수구성": {
           "Risk Adj. ROI": 11.7,
           "Risk (안전도)": 13.5,
@@ -1771,7 +1960,14 @@
           "https://newsway.co.kr/news/view?ud=2026100812412755010",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=308430",
           "https://stockanalysis.com/quote/kosdaq/308430/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1793,10 +1989,10 @@
         "현재단계": "Phase 3",
         "적응증": "전이성 거세저항성 전립선암(mCRPC)",
         "후보물질": "FC705 (Lu-177 PSMA 방사성치료제)",
-        "현재가": 6330,
+        "현재가": 6320,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 146.5,
+        "시가총액($M)": 146.7,
         "성공확률": 0.5,
         "상승여력": "+100%",
         "하락위험": "-45%",
@@ -1814,7 +2010,7 @@
         "Runway(년)": 4,
         "현금($M)": 27.5,
         "연간소진($M)": 6.9,
-        "이벤트D_day": 214,
+        "이벤트D_day": 213,
         "점수구성": {
           "Risk Adj. ROI": 14.3,
           "Risk (안전도)": 11.5,
@@ -1835,7 +2031,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=220100",
           "https://stockanalysis.com/quote/kosdaq/220100/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1878,7 +2081,7 @@
         "Runway(년)": 1,
         "현금($M)": 171,
         "연간소진($M)": 180,
-        "이벤트D_day": 352,
+        "이벤트D_day": 351,
         "점수구성": {
           "Risk Adj. ROI": 22.2,
           "Risk (안전도)": 10.5,
@@ -1898,7 +2101,14 @@
           "https://www.webull.com/news/15933347042935808",
           "https://www.psychiatrictimes.com/view/positive-phase-3-results-hlp003-as-adjunctive-treatment-for-major-depressive-disorder",
           "https://stockanalysis.com/stocks/help/"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway D (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1941,7 +2151,7 @@
         "Runway(년)": 2.6,
         "현금($M)": 1154,
         "연간소진($M)": 440,
-        "이벤트D_day": 17,
+        "이벤트D_day": 16,
         "점수구성": {
           "Risk Adj. ROI": 2.9,
           "Risk (안전도)": 17.5,
@@ -1962,7 +2172,14 @@
           "https://www.rttnews.com/3712562/xenon-reports-q3-results-expects-x-nova2-data-in-december-and-advances-pain-programs-toward-phase-2.aspx",
           "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526453521/xene-ex99_1.htm",
           "https://www.biopharmadive.com/news/xenon-azetukalner-depression-trial-halt-adverse-events/830756/"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -1987,7 +2204,7 @@
         "현재가": 67800,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 1564.7,
+        "시가총액($M)": 1569.4,
         "성공확률": 0.45,
         "상승여력": "+150%",
         "하락위험": "-65%",
@@ -2005,7 +2222,7 @@
         "Runway(년)": 2.1,
         "현금($M)": 30.1,
         "연간소진($M)": 14.1,
-        "이벤트D_day": 306,
+        "이벤트D_day": 305,
         "점수구성": {
           "Risk Adj. ROI": 11.4,
           "Risk (안전도)": 12,
@@ -2028,7 +2245,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=140410",
           "https://stockanalysis.com/quote/kosdaq/140410/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2071,7 +2295,7 @@
         "Runway(년)": 0.6,
         "현금($M)": 224,
         "연간소진($M)": 365,
-        "이벤트D_day": 17,
+        "이벤트D_day": 16,
         "점수구성": {
           "Risk Adj. ROI": 13.3,
           "Risk (안전도)": 10,
@@ -2091,7 +2315,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/iva/",
           "https://finance.yahoo.com/healthcare/articles/inventiva-eyes-q4-2026-phase-050206540.html"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway D (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2134,7 +2365,7 @@
         "Runway(년)": 1.8,
         "현금($M)": 722.3,
         "연간소진($M)": 400,
-        "이벤트D_day": 214,
+        "이벤트D_day": 213,
         "점수구성": {
           "Risk Adj. ROI": 7.2,
           "Risk (안전도)": 15,
@@ -2153,7 +2384,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/imvt/",
           "https://finviz.com/news/418908/immunovant-provides-corporate-updates-and-reports-financial-results-for-the-quarter-ended-september-30-2026"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2175,10 +2413,10 @@
         "현재단계": "품목허가 심사",
         "적응증": "재발·불응성 미만성 거대B세포림프종(DLBCL)",
         "후보물질": "네스페셀 (AT101, CD19 CAR-T)",
-        "현재가": 24850,
+        "현재가": 24500,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 372.6,
+        "시가총액($M)": 368.5,
         "성공확률": 0.6,
         "상승여력": "+45%",
         "하락위험": "-35%",
@@ -2196,7 +2434,7 @@
         "Runway(년)": 1.8,
         "현금($M)": 23.7,
         "연간소진($M)": 13.4,
-        "이벤트D_day": 64,
+        "이벤트D_day": 63,
         "점수구성": {
           "Risk Adj. ROI": 8.7,
           "Risk (안전도)": 12.5,
@@ -2219,7 +2457,14 @@
           "https://news.bizwatch.co.kr/article/healthcare/2026/11/09/0031",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=174900",
           "https://stockanalysis.com/quote/kosdaq/174900/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway C (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2241,10 +2486,10 @@
         "현재단계": "Phase 3 topline 대기",
         "적응증": "무릎 골관절염",
         "후보물질": "TG-C (구 인보사)",
-        "현재가": 16850,
+        "현재가": 16920,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 1070.1,
+        "시가총액($M)": 1077.8,
         "성공확률": 0.25,
         "상승여력": "+130%",
         "하락위험": "-55%",
@@ -2262,7 +2507,7 @@
         "Runway(년)": 2.5,
         "현금($M)": 44.8,
         "연간소진($M)": 18,
-        "이벤트D_day": 17,
+        "이벤트D_day": 16,
         "점수구성": {
           "Risk Adj. ROI": 0,
           "Risk (안전도)": 9,
@@ -2284,7 +2529,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=950160",
           "https://stockanalysis.com/quote/kosdaq/950160/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway B (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2306,10 +2558,10 @@
         "현재단계": "Phase 3 topline 대기",
         "적응증": "무릎 골관절염",
         "후보물질": "TG-C (인보사, 국내·아시아 권리 및 생산)",
-        "현재가": 13250,
+        "현재가": 13030,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 129.7,
+        "시가총액($M)": 127.9,
         "성공확률": 0.25,
         "상승여력": "+80%",
         "하락위험": "-30%",
@@ -2327,7 +2579,7 @@
         "Runway(년)": "흑자",
         "현금($M)": 7.6,
         "연간소진($M)": 0,
-        "이벤트D_day": 17,
+        "이벤트D_day": 16,
         "점수구성": {
           "Risk Adj. ROI": 0,
           "Risk (안전도)": 9.5,
@@ -2349,7 +2601,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=102940",
           "https://stockanalysis.com/quote/kosdaq/102940/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2374,7 +2633,7 @@
         "현재가": 22100,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 1064.4,
+        "시가총액($M)": 1067.6,
         "성공확률": 0.2,
         "상승여력": "+80%",
         "하락위험": "-50%",
@@ -2392,7 +2651,7 @@
         "Runway(년)": 5.2,
         "현금($M)": 19.3,
         "연간소진($M)": 3.7,
-        "이벤트D_day": 33,
+        "이벤트D_day": 32,
         "점수구성": {
           "Risk Adj. ROI": 0,
           "Risk (안전도)": 10,
@@ -2415,7 +2674,14 @@
         "출처": [
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=007390",
           "https://stockanalysis.com/quote/kosdaq/007390/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✓ Runway A (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2437,10 +2703,10 @@
         "현재단계": "PDUFA 대기",
         "적응증": "간세포암 1차 치료",
         "후보물질": "리보세라닙 + 캄렐리주맙",
-        "현재가": 31700,
+        "현재가": 31550,
         "통화": "KRW",
         "가격기준일": "2026-11-27",
-        "시가총액($M)": 3157.9,
+        "시가총액($M)": 3152.4,
         "성공확률": 0.55,
         "상승여력": "+60%",
         "하락위험": "-40%",
@@ -2458,7 +2724,7 @@
         "Runway(년)": 0.5,
         "현금($M)": 40.5,
         "연간소진($M)": 74.7,
-        "이벤트D_day": 132,
+        "이벤트D_day": 131,
         "점수구성": {
           "Risk Adj. ROI": 8.8,
           "Risk (안전도)": 10,
@@ -2480,7 +2746,14 @@
           "https://www.dailypharm.com/user/news/343282",
           "https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=028300",
           "https://stockanalysis.com/quote/kosdaq/028300/financials/balance-sheet/?p=quarterly"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway D (A·B만)"
+          ]
+        }
       }
     },
     {
@@ -2523,7 +2796,7 @@
         "Runway(년)": 0.8,
         "현금($M)": 129.6,
         "연간소진($M)": 165,
-        "이벤트D_day": 79,
+        "이벤트D_day": 78,
         "점수구성": {
           "Risk Adj. ROI": 7,
           "Risk (안전도)": 12.5,
@@ -2542,7 +2815,14 @@
         "출처": [
           "https://stockanalysis.com/stocks/svra/",
           "https://www.techtimes.com/articles/331233/20261121/fda-misses-sunday-savara-decision-date-inhaled-lung-drug-no-rejection-no-new-date.htm"
-        ]
+        ],
+        "매수조건": {
+          "통과": false,
+          "근거": [
+            "✗ 등급 C (최소 A)",
+            "✗ Runway D (A·B만)"
+          ]
+        }
       }
     }
   ],
@@ -2612,6 +2892,28 @@
       "Risk Adjusted ROI가 높으면 이벤트가 먼 종목도 상위에 오른다.",
       "커트라인은 통계적 근거가 아니라 S등급 수를 소수로 맞추려고 정한 값이다."
     ],
+    "trade_rules": {
+      "note": "사용자(Cobious)가 직접 정한 규칙을 기계적으로 적용. 매매 권유가 아님. 판정 순서: 재평가 필요 → 매도 검토 → 추가 매수 검토 → 보유 유지.",
+      "sell": {
+        "매도안내선_pct": [
+          200
+        ],
+        "손실점검선_pct": -50,
+        "등급C_재점검": true,
+        "비중한도경고": false,
+        "Runway_CD_매도검토": true
+      },
+      "buy": {
+        "최소등급": "A",
+        "최소RA_ROI": null,
+        "목표비중_pct": 25,
+        "평균단가대비하락_pct": null,
+        "이벤트직전매수금지_일": null,
+        "Runway": "A·B만",
+        "수량계산": "새 자금으로 신호 종목을 함께 살 때 각 종목이 목표 비중을 넘지 않는 최대 주수"
+      },
+      "재평가기준_일": 30
+    },
     "disclaimer": [
       "본 자료는 공개 정보와 정해진 규칙에 따른 스크리닝 결과이며 개인 맞춤형 투자 자문이 아니다."
     ]
